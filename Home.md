@@ -2,20 +2,20 @@
 														
 |Test case |	Utility method                         |	USEFUL/ is not USEFUL             | Jacoco code coverage|												
 |----------|-------------------------------------------|------------------------------------------|----------------------|															
-|test17    |	calculateDirection()|	USEFUL                                 |                 |														
+|test17    |	calculateDirection()|	USEFUL                                 |           73.00%      |														
 |test46    |	calculateDirection()|	USEFUL                                 |                   |
-|test20    |calculateHttpStatusFromArrowheadException()|	USEFUL|	0.00%|													
+|test20    |calculateHttpStatusFromArrowheadException()| IS NOT USEFUL  IRRELEVANT PARAMETERS FOR  assertTrue METHOD|	0.00%|													
 |test38|	convertStringToRelayType|	USEFUL|	61.00%|													
 |test48|	convertStringToRelayType|	USEFUL||														
 |test54| convertStringToRelayType|	USEFUL	||													
 |test64|	convertStringToRelayType|	 IS NOT   USEFUL,   IRRELEVANT PARAMETERS FOR  assertTrue METHOD ||														
 |test79|	convertStringToRelayType|	USEFUL			||											
 |test82|	convertStringToRelayType|	REPEATED  , IS NOT USEFUL||														
-|test35|	createURI()|	 IS NOT USEFUL INAPPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL NOT BE EXECUTED 	||													
-|test36|	createURI()|	 IS NOT USEFUL INAPPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL NOT BE EXECUTED ||														
-|test37|	createURI()|	IS NOT USEFUL INAPPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL NOT BE EXECUTED 	||													
-|test39|	createURI()|	S NOT USEFUL INAPPROPRIATE VALUE FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL NOT BE EXECUTED	||													
-|test41|	createURI()|	IS NOT USEFUL INAPPROPRIATE VALUE FOR PORT SO THE BUILD METHOD IN THE UTILITY CLASS WILL NOT BE EXECUTED	||													
+|test35|	createURI()|	 IS  USEFUL APPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL  BE EXECUTED |100%|													
+|test36|	createURI()|	 IS  USEFUL APPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL  BE EXECUTED  ||														
+|test37|	createURI()|	 IS  USEFUL APPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL  BE EXECUTED ||													
+|test39|	createURI()|	 IS  USEFUL APPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL  BE EXECUTED ||													
+|test41|	createURI()|	 IS  USEFUL APPROPRIATE VALUES FOR SHEMA SO THE BUILD METHOD IN THE UTILITY CLASS WILL  BE EXECUTED ||													
 |test52|	createURI()|	 IS NOT USEFUL, INAPPROPRIATE PARAMETERS FOR assertTrue METHOD	||													
 |test56|	createURI()|	USEFUL			||											
 |test61|	createURI()|	REPEATED TEST CASE , IS NOT USEFUL, INAPPROPRIATE PARAMETERS FOR THE METHOD	||													
@@ -46,13 +46,13 @@
 |test27|	isKeyStoreCNArrowheadValid()|	IS  NOT USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD	||													
 |test33|	isKeyStoreCNArrowheadValid()|	 IS NOT USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD			||											
 |test45|	isKeyStoreCNArrowheadValid()|	 IS NOT USEFUL		||												
-|test47|	isKeyStoreCNArrowheadValid()|	IS NOT USEFUL, INAPPROPRIATE PARAMETERS FOR THE assertTrue METHOD 	||													
+|test47|	isKeyStoreCNArrowheadValid()|	IS USEFUL, APPROPRIATE PARAMETERS FOR THE assertTrue METHOD  	||													
 |test51|	isKeyStoreCNArrowheadValid()|	 IS NOT USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD 		||												
-|test59|	isKeyStoreCNArrowheadValid()|	 INAPPROPRIATE  PARAMETERS INSIDE assertTrue METHOD||														
-|test78|	isKeyStoreCNArrowheadValid()|	IS NOT USEFUL, INAPPROPRIATE INPUTS||														
+|test59|	isKeyStoreCNArrowheadValid()|	 APPROPRIATE  PARAMETERS INSIDE assertTrue METHOD||														
+|test78|	isKeyStoreCNArrowheadValid()|	 USEFUL, APPROPRIATE INPUTS||														
 |test09|	map2Text()|	THE TEST CASE IS USEFUL AND CHECKS THE FIRST IF CONDITION|	100.00%		|			|								
-|test65|	map2Text()|	IS NOT USEFUL,   IRRELEVANT   PARAMETERS FOR  assertTrue METHOD	||													
-|test83|	map2Text()|	  IS NOT USEFUL , INAPPROPRIATE PARAMETERS FOR assertTrue METHOD||														
+|test65|	map2Text()|	USEFUL,   RELEVANT   PARAMETERS CHOSEN FOR  assertTrue METHOD	||													
+|test83|	map2Text()|	   USEFUL , APPROPRIATE PARAMETERS  CHOSEN FOR assertTrue METHOD||														
 |test12|	convertZonedDateTimeToUTCString()|	 THE TEST CASE IS USEFUL|	30.00%		|											
 |test10|	parseUTCStringToLocalZonedDateTime()|	THE TEST CASE IS USEFUL AND CHECKS FOR IRRELEVANT INPUTS	|12.00%	|												
 |test28|	parseUTCStringToLocalZonedDateTime()|	USEFUL		||												
@@ -61,11 +61,11 @@
 |test02|	stripEndSlash()|	 USEFUL  IN THE TEST THE LAST SYMBOLS IS STRIPED AND TESTED|	50.00%				|									
 |test24|	stripEndSlash()|	IS NOT USEFUL, REPEATED		||												
 |test26|	stripEndSlash()|	 IS NOT  USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD||														
-|test66|	text2Map()|	 THE EXPECTED BEHAVIOR FOR THIS  TEST CASE INPUT IS NULL , IS NOT USEFUL  IRRELEVANT PARAMETERS FOR  assertTrue METHOD	|87.00%	|												
-|test72|	text2Map()|	   IS NOT USEFUL - THE EXPECTED IS NULL SO ASSERTNULL IS SUITABLE CHOICE RATHER THAN ASSERTNOTNULL		||												
+|test66|	text2Map()|	 IS  USEFUL – RELEVANT PARAMETERS FOR  assertTrue METHOD|87.00%	|												
+|test72|	text2Map()|	    IS USEFUL 		||												
 |test77|	text2Map()|	 IS NOT USEFUL, REPEATED	||													
 |test08|	toJson()|	 THE TEST CASE IS NOT USEFUL THE assertTrue CONDITION WAS NOT SET APPROPRIATELY|	40.00%	|												
-|test23|	toJson()|	IS NOT USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD ||														
+|test23|	toJson()|	IS  USEFUL -  APPROPRIATE PARAMETERS WERE  CHOSEN FOR THE assertTrue METHOD||														
 |test11|	toPrettyJson()|	IS NOT USEFUL IRRELEVANT PARAMETERS FOR assertTrue	|37.00%	|												
 |test15|	toPrettyJson()|	IS NOT USEFUL -  APPROPRIATE PARAMETERS WERE NOT CHOSEN FOR THE assertTrue METHOD||														
 |test29|	toPrettyJson()|	 IS NOT USEFUL INAPPROPRIATE PARAMETERS FOR assertTrue METHOD - THE INPUT IS NOT IN CORRECT  JSON FORMAT 		||												
